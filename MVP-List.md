@@ -8,7 +8,7 @@
 
 ### 4. Channels (2 days)
 
-### 5. Direct Message (1 days)
+### 5. Direct Message (2 days)
 
 ### 6. Teams or multi-person DM (1 day)
 
