@@ -3,5 +3,5 @@ Welcome to the SlackFSP wiki!
 
 
 # Slack FSP Design Documents
-- [MVP List](https://www.example.com)
+- [MVP List](https://github.com/JuanMBarba/SlackFSP/wiki/MVP-List)
 - [Schema](https://www.example.com)
