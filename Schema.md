@@ -27,4 +27,10 @@
 | `channel_id`  | integer   | not null, indexed, unique |
 | `created_at`  | datetime  | not null                  |
 
+## `users_channels`
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| `id`          | integer   | not null, primary key     |
+| `user_id`     | integer   | not null, indexed         |
+| `channel_id`  | integer   | not null, indexed         |
 
