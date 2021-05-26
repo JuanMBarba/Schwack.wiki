@@ -1,6 +1,6 @@
 # Stack FSP Sample State
 
-```
+```javascript
 {
     entities: {
         users: {
