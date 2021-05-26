@@ -1,1 +1,1 @@
-# Stack FSP Sample State
+# Stack FSP State Shape
