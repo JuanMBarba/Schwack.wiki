@@ -1,4 +1,4 @@
-# Stack FSP State Shape
+# Stack FSP Sample State
 
 ```
 {
