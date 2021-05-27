@@ -52,6 +52,6 @@
     - `channel_id` is a foreign key for the `channels` table
 - This will be used to show which `users` joined which `channels`
 - The `user_id` and `channel_id` pair should be unique
-    - `user` shouldn't be joined to the `channel` twice 
+    - `user` shouldn't be joined to the same `channel` twice 
 
 
