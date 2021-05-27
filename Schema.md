@@ -21,9 +21,10 @@
 |` description` | string    |                       |
 | `dm_channel`     | boolean   | not null                  |
 
--`channels` will have many `users`
--`channels` will have many `messages`
--`dm_channel` will be used to make a channel into a dm specific channel
+- `channels` will have many `users`
+- `channels` will have many `messages`
+- `dm_channel` will be used to make a channel into a DM specific channel
+    - will be `true` if it is a DM channel
    - DM's seem to be similar to a private kind of channel
 
 ## `messages`
@@ -38,7 +39,7 @@
 - A `message` belongs to a single `user`
     - `user_id` is a foreign key for the `users` table
 - A `message` belongs to a single `channel`
-    -`channel_id` is a foreign key for the `channels` table
+    - `channel_id` is a foreign key for the `channels` table
 
 ## `users_channels`
 | column name | data type | details                   |
@@ -47,7 +48,7 @@
 | `user_id`     | integer   | not null, indexed, foreign key       |
 | `channel_id`  | integer   | not null, indexed, foreign key       |
 - This is a joins table for the `users` and `channels` tables
-    -`user_id` is a foreign key for the `users` table
-    -`channel_id` is a foreign key for the `channels` table
+    - `user_id` is a foreign key for the `users` table
+    - `channel_id` is a foreign key for the `channels` table
 
 
