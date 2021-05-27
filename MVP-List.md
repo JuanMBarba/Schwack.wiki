@@ -11,16 +11,16 @@ SlackFSP(To be renamed) is a Slack clone where user's can communicate in differe
     - Login needs email and password
 - Users should be able to sign via a guest/demo login
 
-### 3. Channels (2 days)
+### 3. Live chat (2 days)
+- Users should be able to create a message on a channel
+- User's chat should update when new message is created in channel
+- Users should be able to delete/edit their messages
+
+### 4. Channels (2 days)
 - Users should be able to create channels on a workspace
 - Users should be able to invite others to the channel
 - Users should be able to see a list of their joined channels
 - Users should be able to see the current chat of the selected channel
-
-### 4. Live chat (2 days)
-- Users should be able to create a message on a channel
-- User's chat should update when new message is created in channel
-- Users should be able to delete/edit their messages
 
 ### 5. Direct Message (2 days)
 - Users should be able to message other users directly
