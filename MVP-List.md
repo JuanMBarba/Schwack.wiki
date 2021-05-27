@@ -1,5 +1,5 @@
 # MVP List
-SlackFSP(To be renamed) is a Slack clone where user's can communicate in different channels where the channel's chat is live. The user's can also communicate with other users through direct messages which can be between two people or a small group.
+SlackFSP(To be renamed) is a Slack clone where user's can communicate in different channels where the channel's chat is live. The user's can also communicate with other users through direct messages which can be between two people or a selected group.
 
 
 ### 1. Hosting on Heroku (0.5 days)
