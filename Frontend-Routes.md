@@ -23,7 +23,7 @@
 - `/channel/:channelId`
     - `ChannelComponent`
         - `MessageList`
-            -`MessageListItem`
+            - `MessageListItem`
     - The given channel will be displayed
         - This includes all the messages in the channel
     - This channel can also be a DM channel
