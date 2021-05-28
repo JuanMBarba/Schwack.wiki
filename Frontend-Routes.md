@@ -19,7 +19,7 @@
     - The sidebar on the left will be displayed
         - This includes a Channel List and a DM Channel List
     - If this is the exact route, the user will be redirected
-        - The current user's first channel on the list will be the destination
+        - The current user's first channel on their channel list will be the destination
 - `/channel/:channelId`
     - `ChannelComponent`
         - `MessageList`
