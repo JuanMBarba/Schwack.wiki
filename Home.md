@@ -1,8 +1,9 @@
-Welcome to the SlackFSP wiki!
+Welcome to the Schwack wiki!
 
 
 
-# Slack FSP Design Documents
+# Schwack Design Documents
+[Live App](https://github.com/JuanMBarba/SlackFSP/wiki/)
 - [MVP List](https://github.com/JuanMBarba/SlackFSP/wiki/MVP-List)
 - [Schema](https://github.com/JuanMBarba/SlackFSP/wiki/Schema)
 - [Sample Shape](https://github.com/JuanMBarba/SlackFSP/wiki/Sample-State)
