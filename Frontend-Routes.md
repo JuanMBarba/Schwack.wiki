@@ -7,7 +7,7 @@
 - `/login`
     - `SessionForm`
 - `/signup`
-    - `SessionForm
+    - `SessionForm`
 
 ## Logged In Routes:
 - `/`
