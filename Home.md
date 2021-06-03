@@ -3,7 +3,7 @@ Welcome to the Schwack wiki!
 
 
 # Schwack Design Documents
-[Live App](https://github.com/JuanMBarba/SlackFSP/wiki/)
+[Live App](https://schwack.herokuapp.com/#/)
 - [MVP List](https://github.com/JuanMBarba/SlackFSP/wiki/MVP-List)
 - [Schema](https://github.com/JuanMBarba/SlackFSP/wiki/Schema)
 - [Sample Shape](https://github.com/JuanMBarba/SlackFSP/wiki/Sample-State)
