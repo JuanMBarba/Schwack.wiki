@@ -35,13 +35,14 @@
 | `body`        | text    | not null                  |
 | `channel_id`  | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                  |
+| `updated_at`  | datetime  | not null                  |
 
 - A `message` belongs to a single `user`
     - `user_id` is a foreign key for the `users` table
 - A `message` belongs to a single `channel`
     - `channel_id` is a foreign key for the `channels` table
 
-## `users_channels`
+## `memberships`
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
